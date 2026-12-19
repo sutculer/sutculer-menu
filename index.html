@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sütçüler Çay Bahçesi | QR Menü</title>
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --card: #ffffff;
+      --ink: #1f2421;
+      --muted: #5f6862;
+      --accent: #2c5e3b;
+      --accent-soft: #e8f0ea;
+      --border: #e5e0d8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f472c, #2c5e3b);
+      color: #fff;
+      border-radius: 18px;
+      padding: 24px 20px;
+      text-align: center;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(31, 71, 44, 0.16);
+    }
+
+    header .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.16);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 13px;
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      scrollbar-width: none;
+    }
+    nav::-webkit-scrollbar { display: none; }
+
+    nav a {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    section h2 {
+      font-size: 17px;
+      color: var(--accent);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px dashed #ece7df;
+    }
+
+    .item:last-child { border-bottom: none; }
+
+    .item-name {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .price {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 10px 4px 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="tag">Dijital Menü</div>
+      <h1>Sütçüler Çay Bahçesi</h1>
+      <p>Afiyet olsun</p>
+    </header>
+
+    <nav>
+      <a href="#yemekler">Yemekler</a>
+      <a href="#soguk">Soğuk İçecekler</a>
+      <a href="#soguk-cay">Soğuk Çay</a>
+      <a href="#meyve-suyu">Meyve Suları</a>
+      <a href="#sicak">Sıcak İçecekler</a>
+      <a href="#kahveler">Kahveler</a>
+    </nav>
+
+    <section id="yemekler">
+      <h2>Yemekler</h2>
+      <div class="item"><span class="item-name">İncik Yarım</span><span class="price">120 TL</span></div>
+      <div class="item"><span class="item-name">Şinitzel Yarım</span><span class="price">80 TL</span></div>
+      <div class="item"><span class="item-name">Porsiyon Şinitzel</span><span class="price">100 TL</span></div>
+      <div class="item"><span class="item-name">Köfte Ekmek Yarım</span><span class="price">175 TL</span></div>
+      <div class="item"><span class="item-name">Tost Yarım</span><span class="price">90 TL</span></div>
+      <div class="item"><span class="item-name">Karışık Et Dönerli Tost</span><span class="price">120 TL</span></div>
+      <div class="item"><span class="item-name">Et Döner Yarım</span><span class="price">150 TL</span></div>
+      <div class="item"><span class="item-name">Kumru</span><span class="price">150 TL</span></div>
+      <div class="item"><span class="item-name">Patso</span><span class="price">100 TL</span></div>
+      <div class="item"><span class="item-name">Kokoreç Yarım</span><span class="price">150 TL</span></div>
+      <div class="item"><span class="item-name">Patates Tabağı</span><span class="price">80 TL</span></div>
+    </section>
+
+    <section id="soguk">
+      <h2>Soğuk İçecekler</h2>
+      <div class="item"><span class="item-name">Cam Şişe Kola</span><span class="price">40 TL</span></div>
+      <div class="item"><span class="item-name">Kutu Kola</span><span class="price">50 TL</span></div>
+      <div class="item"><span class="item-name">Gazoz</span><span class="price">40 TL</span></div>
+      <div class="item"><span class="item-name">Sade Soda</span><span class="price">20 TL</span></div>
+      <div class="item"><span class="item-name">Ayran</span><span class="price">15 TL</span></div>
+      <div class="item"><span class="item-name">Su</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Fındıklı Atom</span><span class="price">100 TL</span></div>
+      <div class="item"><span class="item-name">Meyveli Soda – Karpuz Çilek</span><span class="price">25 TL</span></div>
+      <div class="item"><span class="item-name">Meyveli Soda – Elma</span><span class="price">25 TL</span></div>
+      <div class="item"><span class="item-name">Meyveli Soda – Limon</span><span class="price">25 TL</span></div>
+      <div class="item"><span class="item-name">Meyveli Soda – Karadut</span><span class="price">25 TL</span></div>
+      <div class="item"><span class="item-name">Meyveli Soda – Mandalina</span><span class="price">25 TL</span></div>
+      <div class="item"><span class="item-name">Meyveli Soda – Nar</span><span class="price">25 TL</span></div>
+    </section>
+
+    <section id="soguk-cay">
+      <h2>Soğuk Çay Çeşitleri</h2>
+      <div class="item"><span class="item-name">Limon</span><span class="price">50 TL</span></div>
+      <div class="item"><span class="item-name">Şeftali</span><span class="price">50 TL</span></div>
+    </section>
+
+    <section id="meyve-suyu">
+      <h2>Meyve Suları</h2>
+      <div class="item"><span class="item-name">Şeftali</span><span class="price">50 TL</span></div>
+      <div class="item"><span class="item-name">Kayısı</span><span class="price">50 TL</span></div>
+      <div class="item"><span class="item-name">Vişne</span><span class="price">50 TL</span></div>
+      <div class="item"><span class="item-name">Karışık</span><span class="price">50 TL</span></div>
+    </section>
+
+    <section id="sicak">
+      <h2>Sıcak İçecekler</h2>
+      <div class="item"><span class="item-name">Şeftali</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Elma</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Muz</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Karadut</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Kivi</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Kuşburnu</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Nane Limon</span><span class="price">10 TL</span></div>
+      <div class="item"><span class="item-name">Sıcak Çikolata</span><span class="price">80 TL</span></div>
+      <div class="item"><span class="item-name">Kakao</span><span class="price">20 TL</span></div>
+      <div class="item"><span class="item-name">Salep (Küçük / Büyük)</span><span class="price">20 TL / 40 TL</span></div>
+    </section>
+
+    <section id="kahveler">
+      <h2>Kahveler</h2>
+      <div class="item"><span class="item-name">Türk Kahvesi</span><span class="price">40 TL</span></div>
+      <div class="item"><span class="item-name">Nescafe (Küçük / Büyük)</span><span class="price">20 TL / 40 TL</span></div>
+      <div class="item"><span class="item-name">Ice Jacobs</span><span class="price">80 TL</span></div>
+      <div class="item"><span class="item-name">Espresso</span><span class="price">80 TL</span></div>
+      <div class="item"><span class="item-name">Double Espresso</span><span class="price">80 TL</span></div>
+      <div class="item"><span class="item-name">Cappuccino</span><span class="price">80 TL</span></div>
+      <div class="item"><span class="item-name">Mocha</span><span class="price">80 TL</span></div>
+    </section>
+
+    <footer>Sütçüler Çay Bahçesi • QR Dijital Menü</footer>
+  </div>
+</body>
+</html>
